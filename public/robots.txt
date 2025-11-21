@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Disallow admin or private pages if any
+# Disallow: /admin/
+# Disallow: /private/
+
+# Sitemap location
+Sitemap: https://www.athenic.xyz/sitemap.xml
+
