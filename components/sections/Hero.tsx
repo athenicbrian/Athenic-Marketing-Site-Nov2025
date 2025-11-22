@@ -43,7 +43,7 @@ export default function Hero() {
             transition={{ delay: 0.3, duration: 0.6 }}
             className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 bg-gradient-to-r from-white via-primary-100 to-accent-100 bg-clip-text text-transparent max-w-3xl mx-auto"
           >
-            Pur Your DeFi inside a
+            Put Your DeFi inside a
             <br />
             <span className="bg-gradient-to-r from-primary-400 to-accent-400 bg-clip-text text-transparent">
               Tax-Advantaged IRA.
